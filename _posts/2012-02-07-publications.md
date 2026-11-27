@@ -29,10 +29,17 @@ KR Patent: Hyeonjoon Moon, Kyungbok Min, Junyoung Nam, Hanxiang Wang, <strong>L.
 <h2 style="color:#1565c0">SCI/SCIE/ESCI Journal Articles</h2>
 <ol>
 
-
 <li>
 <b>L. Minh Dang</b>, Sufyan Danish, Muhammad Fayaz, Gul E Arzu, Andy Nguyen, Hyoung-Kyu Song, Hyeonjoon Moon, <a href="https://www.sciencedirect.com/science/article/pii/S0957582026007196" target="_blank">"Artificial Intelligence for Climate Change Mitigation and Adaptation: A Domain-Structured Review of Methods, Applications, and Research Gaps for Seven High-Impact Domains</a>, <i>Process Safety and Environmental Protection </i>, 01, June 2026. [<strong>IF</strong>: 7.9, Q1]
  <a class="pdflink" href="/public/papers/minhclimate26.pdf" target="_blank">
+      <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
+ </a>
+</li>
+
+
+<li>
+<b>L. Minh Dang</b>, Gayoon Lee, Sufyan Danish, Muhammad Fayaz, Tan N Nguyen, Kihak Lee, and Hyeonjoon Moon, <a href="https://www.sciencedirect.com/science/article/pii/S0957582026007196" target="_blank">"Pixel-level defect segmentation for bridge exterior using an improved query-based Transformer</a>, <i>Developments in the Built Environment</i>, 01, June 2026. [<strong>IF</strong>: 8.7, Q1]
+ <a class="pdflink" href="/public/papers/minhbridge26.pdf" target="_blank">
       <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
  </a>
 </li>
@@ -54,6 +61,13 @@ KR Patent: Hyeonjoon Moon, Kyungbok Min, Junyoung Nam, Hanxiang Wang, <strong>L.
 <li>
 Mengyao Ma, Yanfen Li, Jipei Cao, Hanxiang Wang, Tan N. Nguyen, and <b>L. Minh Dang</b>, <a href="https://www.sciencedirect.com/science/article/pii/S0168169926006903" target="_blank">LSCDNet: leveraging fine-grained contextual cues for precise detection of small target crop disease spots in complex field environments</a>, <i>Computers and Electronics in Agriculture</i>, June 2026. [<strong>IF</strong>: 10.3, Q1]
  <a class="pdflink" href="/public/papers/hanxiangcompag_26.pdf" target="_blank">
+      <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
+ </a>
+</li>
+
+<li>
+Muhammad Fayaz, Gul E. Arzu, Sufyan Danish, <b>L. Minh Dang</b>, and Hyeonjoon Moon, <a href="https://www.nature.com/articles/s41598-026-73042-4" target="_blank">Optimized vision transformer with shifted patch and local attention for robust land cover mapping</a>, <i>Scientific Reports</i>, November 2026. [<strong>IF</strong>: 4.9, Q1]
+ <a class="pdflink" href="/public/papers/fayazsr26.pdf" target="_blank">
       <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
  </a>
 </li>
