@@ -89,16 +89,16 @@ title: Professional Activities
 <p>Deadline for submission: March 2027</p>
  </li>
  
-<li>
- <b>MDPI Electronics</b>
-<p><a href="https://www.mdpi.com/journal/electronics/special_issues/15MG944U1O" target="_blank">Efficient Learning for Computer Vision: Few-Shot, Weakly Supervised and Unsupervised Approaches</a></p>
-<p>Deadline for submission: 15 November 2026</p>
+  <li>
+ <b>MDPI Applied Sciences</b>
+<p><a href="https://www.mdpi.com/journal/applsci/special_issues/64F0937659 " target="_blank">Next-Generation Computer Vision and Pattern Recognition</a></p>
+<p>Deadline for submission: June 2027</p>
  </li>
 
  <li>
  <b>MDPI Mathematics</b>
 <p><a href="https://www.mdpi.com/journal/mathematics/special_issues/3CD575043C" target="_blank">Recent Advances and Applications of Artificial Neural Networks</a></p>
-<p>Deadline for submission: 15 November 2026</p>
+<p>Deadline for submission: July 2027</p>
  </li>
  
  </ul>
@@ -112,10 +112,12 @@ title: Professional Activities
 
 
 
+
  <br/>
  
  <h2>Closed SI</h2>
  <ul>
+ <li><a href="https://www.mdpi.com/journal/electronics/special_issues/15MG944U1O" target="_blank">MDPI Electronics: Efficient Learning for Computer Vision: Few-Shot, Weakly Supervised and Unsupervised Approaches</a></li>
  <li><a href="https://www.mdpi.com/journal/applsci/special_issues/71JJ0FRYLW" target="_blank">MDPI Applied Sciences: Human-Centric Multimodal Artificial Intelligence: Transparency and Verifiable Reliability</a></li>
  <li><a href="https://www.mdpi.com/journal/electronics/special_issues/15MG944U1O" target="_blank">MDPI Electronics: Efficient Learning for Computer Vision: Few-Shot, Weakly Supervised and Unsupervised Approaches</a></li>
  <li><a href="https://www.mdpi.com/journal/applsci/special_issues/89394W0M64" target="_blank">MDPI Applied Sciences: State-of-the-Art of Computer Vision and Pattern Recognition</a></li>

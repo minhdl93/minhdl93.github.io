@@ -38,8 +38,16 @@ KR Patent: Hyeonjoon Moon, Kyungbok Min, Junyoung Nam, Hanxiang Wang, <strong>L.
 
 
 <li>
-<b>L. Minh Dang</b>, Gayoon Lee, Sufyan Danish, Muhammad Fayaz, Tan N Nguyen, Kihak Lee, and Hyeonjoon Moon, <a href="https://www.sciencedirect.com/science/article/pii/S0957582026007196" target="_blank">"Pixel-level defect segmentation for bridge exterior using an improved query-based Transformer</a>, <i>Developments in the Built Environment</i>, 01, June 2026. [<strong>IF</strong>: 8.7, Q1]
+<b>L. Minh Dang</b>, Gayoon Lee, Sufyan Danish, Muhammad Fayaz, Tan N. Nguyen, Kihak Lee, and Hyeonjoon Moon, <a href="https://www.sciencedirect.com/science/article/pii/S0957582026007196" target="_blank">"Pixel-level defect segmentation for bridge exterior using an improved query-based Transformer</a>, <i>Developments in the Built Environment</i>, 01, June 2026. [<strong>IF</strong>: 8.7, Q1]
  <a class="pdflink" href="/public/papers/minhbridge26.pdf" target="_blank">
+      <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
+ </a>
+</li>
+
+
+<li>
+<b>L. Minh Dang</b>, Sufyan Danish, Kyungbok Min, Gul E Arzu, Lilia Tightiz, Han Yong Park, Hyoung-Kyu Song, Hyeonjoon Moon, <a href="https://www.sciencedirect.com/science/article/pii/S2772375526005903" target="_blank">Field-Scale Crop Growth Stage Mapping Using Multispectral Images and Deep Hierarchical Segmentation </a>, <i>Smart Agricultural Technology</i>, 01, June 2026. [<strong>IF</strong>: 7.1, Q1]
+ <a class="pdflink" href="/public/papers/ATECH102365.pdf" target="_blank">
       <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
  </a>
 </li>
@@ -51,12 +59,6 @@ KR Patent: Hyeonjoon Moon, Kyungbok Min, Junyoung Nam, Hanxiang Wang, <strong>L.
  </a>
 </li>
 
-<li>
-<b>L. Minh Dang</b>, Sufyan Danish, Kyungbok Min, Gul E Arzu, Lilia Tightiz, Han Yong Park, Hyoung-Kyu Song, Hyeonjoon Moon, <a href="https://www.sciencedirect.com/science/article/pii/S2772375526005903" target="_blank">Field-Scale Crop Growth Stage Mapping Using Multispectral Images and Deep Hierarchical Segmentation </a>, <i>Smart Agricultural Technology</i>, 01, June 2026. [<strong>IF</strong>: 7.1, Q1]
- <a class="pdflink" href="/public/papers/ATECH102365.pdf" target="_blank">
-      <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
- </a>
-</li>
 
 <li>
 Mengyao Ma, Yanfen Li, Jipei Cao, Hanxiang Wang, Tan N. Nguyen, and <b>L. Minh Dang</b>, <a href="https://www.sciencedirect.com/science/article/pii/S0168169926006903" target="_blank">LSCDNet: leveraging fine-grained contextual cues for precise detection of small target crop disease spots in complex field environments</a>, <i>Computers and Electronics in Agriculture</i>, June 2026. [<strong>IF</strong>: 10.3, Q1]
@@ -64,6 +66,7 @@ Mengyao Ma, Yanfen Li, Jipei Cao, Hanxiang Wang, Tan N. Nguyen, and <b>L. Minh D
       <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
  </a>
 </li>
+
 
 <li>
 Muhammad Fayaz, Gul E. Arzu, Sufyan Danish, <b>L. Minh Dang</b>, and Hyeonjoon Moon, <a href="https://www.nature.com/articles/s41598-026-73042-4" target="_blank">Optimized vision transformer with shifted patch and local attention for robust land cover mapping</a>, <i>Scientific Reports</i>, November 2026. [<strong>IF</strong>: 4.9, Q1]
@@ -73,7 +76,14 @@ Muhammad Fayaz, Gul E. Arzu, Sufyan Danish, <b>L. Minh Dang</b>, and Hyeonjoon M
 </li>
 
 <li>
-Seongwook Lee, Seungyeong Kim, Jaemin Oh, L. Minh Dang and Hyeonjoon Moon, <a href="https://www.techscience.com/cmc/online/detail/28371" target="_blank">ReMiss: Missed-Object History for Data Scheduling in Driving-Scene Object Detection</a>, <i>Computers, Materials and Continua</i>, September 2026. [<strong>IF</strong>: 2.4, Q3]
+Nguyen Thu Huong, Pham Dinh Phong, <b>L. Minh Dang</b>, Bui Ngoc Dung, <a href="https://www.techscience.com/cmc/v90n1/70040" target="_blank">ST-YOLOX-FRUIT-PP: A Transformer-Based One-Stage Detector for Multi-Scale Fruit Disease Detection</a>, <i>Computers, Materials and Continua</i>, December 2026. [<strong>IF</strong>: 2.4, Q3]
+ <a class="pdflink" href="/public/papers/TSP_CMC_NGOCDUNG.pdf" target="_blank">
+      <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
+ </a>
+</li> 
+
+<li>
+Seongwook Lee, Seungyeong Kim, Jaemin Oh, <b>L. Minh Dang</b> and Hyeonjoon Moon, <a href="https://www.techscience.com/cmc/online/detail/28371" target="_blank">ReMiss: Missed-Object History for Data Scheduling in Driving-Scene Object Detection</a>, <i>Computers, Materials and Continua</i>, September 2026. [<strong>IF</strong>: 2.4, Q3]
  <a class="pdflink" href="/public/papers/TSP_CMC_87886.pdf" target="_blank">
       <img border="0" src="/public/pictures/pdfminis.png" width="37" height="13">
  </a>
